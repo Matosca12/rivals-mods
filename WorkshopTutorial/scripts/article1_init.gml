@@ -1,1 +1,10 @@
-// article_init is used when the article object is created.
+// Scrap pickups
+sprite_index = sprite_get("scrap_pickup");
+image_index = 0;
+expies_scrap_owner = player_id;
+expies_scrap_lifetime = 360;
+expies_scrap_phase = 0;
+expies_scrap_base_y = y;
+hsp = 0;
+vsp = 0;
+free = false;

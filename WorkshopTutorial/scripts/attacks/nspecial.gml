@@ -40,4 +40,4 @@ set_hitbox_value(AT_NSPECIAL, 1, HG_PROJECTILE_HSPEED, 18);
 
 
 
-set_attack_value(AT_NSPECIAL, AG_MUNO_ATTACK_MISC_ADD, "Cancel into self starting on frame " + string(get_window_value(AT_NSPECIAL, 1, AG_WINDOW_LENGTH) + get_window_value(AT_NSPECIAL, 2, AG_WINDOW_LENGTH) + 1) + ".");
+set_attack_value(AT_NSPECIAL, AG_MUNO_ATTACK_MISC_ADD, "Projectiles travel further and have more hitpause than close-range attacks.");

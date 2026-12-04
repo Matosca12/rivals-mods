@@ -65,9 +65,20 @@ techroll_speed      = 10;       // 8    -  11
 
 //Sprites
 spr_nspecial_proj = sprite_get("nspecial_proj");
+spr_molotov_proj = sprite_get("molotov_proj");
+spr_shrapnel_proj = sprite_get("shrapnel_proj");
 
 // Variables
 rainbow_color = c_white;
+expies_scrap = 0;
+expies_scrap_dropped = false;
+expies_nspecial_level = 0;
+expies_trap_id = noone;
+expies_trap_placed = false;
+expies_active_trap_level = 0;
+expies_adrenaline_timer = 0;
+expies_critical_triggered = false;
+expies_own_acid_timer = 0;
 
 
 

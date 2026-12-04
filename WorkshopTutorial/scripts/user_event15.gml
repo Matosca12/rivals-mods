@@ -357,8 +357,8 @@ with phone{
 	// NOTE: Using sprite_get() does not work here, so sprites must be saved as
 	// variables. See init.gml for an example of this with spr_nspecial_proj.
 	
-	initTip("NSpecial: Fast Repeat Shots");
-	initTipWords("After firing a projectile with NSpecial, you can fire another shot sooner than you can perform any other action. Rack up damage against a distracted opponent!");
+	initTip("NSpecial: Scrap Toss");
+	initTipWords("NSpecial spends Scrap to improve its projectile: 1 piece makes an acid flask, while 3 pieces make a heavy shrapnel bomb. With no Scrap, it fires a light bolt.");
 	if ("spr_nspecial_proj" in player_id) initTipImage_ext(player_id.spr_nspecial_proj, -5, fa_right, 1, c_white, 3, 40, 30, 60, 0);
 	initTipImage_ext(player_id.spr_nspecial, 2, fa_left, 1, c_white, 0, 24, 40, 64, 0);
 	
@@ -371,12 +371,13 @@ with phone{
 	initTipImage(player_id.spr_uspecial, 3, fa_left, 1, c_white, 0);
 	initTipImage(player_id.spr_uspecial, 9, fa_right, 1, c_white, 0);
 	
-	initTip("Jump Cancel with DSpecial");
-	initTipWords("You can cancel Expies' DSpecial with a jump after its hitbox appears. Try wavedashing out of it to quickly reposition.");
+	initTip("DSpecial: Containment Trap");
+	initTipWords("DSpecial places one trap. Spend 1 Scrap for an acid trap or 3 for an electric trap. Strong attacks can break your trap and leave Scrap behind.");
 	initTipImage(player_id.spr_dspecial, -5, fa_center, 1, c_white, 0);
 
 	initTip("Expies");
-	initTipWords("Expies is a character from Casualties Unknown. Check the move list to learn their attacks.");
+	initTipWords("Hit with selected close-range attacks to create Scrap pickups. Collect up to 3 pieces; uncollected pieces expire.");
+	initTipWords("At 100% damage, or after stepping into your own acid, Expies enters Adrenaline for 4 seconds. Strong attacks start faster and hit harder, but the state deals damage over time.");
 	
 	initTip("Phone Controls");
 	initTipWords("On the Character Select Screen, hold the 0 (zero) key on your keyboard to view the expanded list of Compatibility Icons.");

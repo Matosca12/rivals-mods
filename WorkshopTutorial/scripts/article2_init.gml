@@ -1,0 +1,13 @@
+// Down-special trap
+sprite_index = sprite_get("trap_bear");
+image_index = 0;
+expies_owner = player_id;
+expies_trap_level = 0;
+expies_trap_lifetime = 480;
+expies_trap_triggered = false;
+expies_trap_owner_touched = false;
+expies_trap_break_requested = false;
+destroy = false;
+free = false;
+hsp = 0;
+vsp = 0;
